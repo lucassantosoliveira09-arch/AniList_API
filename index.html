@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>Anime Explorer — Discover Anime</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="topbar">
+        <a href="#inicio" class="logo">
+            <span class="logo-symbol">a.</span>
+            <span>anime<span class="logo-light">explorer</span></span>
+        </a>
+
+        <nav class="top-nav">
+            <a href="#inicio" class="active">Discover</a>
+            <a href="#personagens">Characters</a>
+        </nav>
+
+        <div class="header-search">
+            <span>⌕</span>
+            <input type="text" id="searchInput" placeholder="Search anything...">
+            <button id="searchButton">Search</button>
+        </div>
+
+        <div class="header-label">ANIME ARCHIVE</div>
+    </header>
+
+    <aside class="sidebar">
+        <div class="sidebar-section">
+            <span class="sidebar-heading">EXPLORE</span>
+            <a href="#inicio" class="side-link selected">
+                <span>✳</span> Discover
+            </a>
+            <a href="#personagens" class="side-link">
+                <span>▦</span> Characters
+            </a>
+        </div>
+
+        <div class="sidebar-section">
+            <span class="sidebar-heading">COLLECTION</span>
+            <div class="side-description">
+                Explore characters from different anime universes and discover new favorites.
+            </div>
+        </div>
+
+        <div class="sidebar-bottom">
+            <span class="sidebar-dot"></span>
+            Powered by AniList API
+        </div>
+    </aside>
+
+    <main id="inicio">
+        <section class="welcome">
+            <div class="welcome-text">
+                <span class="eyebrow">A WORLD OF ANIME, IN ONE PLACE</span>
+                <h1>Find your next<br><em>favorite character.</em></h1>
+                <p>A visual archive of anime characters, stories and universes waiting to be discovered.</p>
+            </div>
+
+            <div class="welcome-decoration">
+                <span>01</span>
+                <div></div>
+                <span>EXPLORE THE UNKNOWN</span>
+            </div>
+        </section>
+
+        <section class="catalog" id="personagens">
+            <div class="catalog-heading">
+                <div>
+                    <span class="eyebrow">THE CHARACTER ARCHIVE</span>
+                    <h2>Explore the collection<span>.</span></h2>
+                    <p>A curated universe of characters from your favorite stories.</p>
+                </div>
+
+                <div class="catalog-count">
+                    <span class="count-dot"></span>
+                    LIVE DATABASE
+                </div>
+            </div>
+
+            <div class="search-area">
+                <input type="text" id="searchInputMobile" placeholder="Search for a character...">
+                <button id="searchButtonMobile">Search</button>
+            </div>
+
+            <div class="gallery-label">
+                <span>DISCOVERED CHARACTERS</span>
+                <span>01 — ANIME COLLECTION</span>
+            </div>
+
+            <div id="status"></div>
+            <div class="character-grid" id="characterGrid"></div>
+
+            <div class="pagination">
+                <button id="prevButton" disabled>← Previous</button>
+                <span id="pageNumber">Page 1</span>
+                <button id="nextButton">Next →</button>
+            </div>
+        </section>
+
+        <footer>
+            <span>ANIME EXPLORER © 2026</span>
+            <span>MADE FOR ANIME DISCOVERY</span>
+        </footer>
+    </main>
+
+    <div class="modal" id="characterModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
