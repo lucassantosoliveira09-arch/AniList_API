@@ -1,1 +1,1 @@
-# Jinkan_API
+# AniList_API
